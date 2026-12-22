@@ -1,14 +1,13 @@
-# Hi, I'm Tiara Fatimah Azzahra
+# Tiara Fatimah Azzahra
 
-Information Technology student at Institut Teknologi Sepuluh Nopember (ITS), interested in data, AI, and software development.
+I specialize in **data science and machine learning**, with a focus on building reliable predictive models that support better decisions. I also develop AI-powered applications that put these models to practical use.
 
-**Tech I've worked with:** Python, Java, Kotlin, JavaScript, TypeScript, Spark, Kafka, Docker
+### Background
 
-**Featured projects:**
+- Information Technology student at Institut Teknologi Sepuluh Nopember (ITS), Surabaya
+- Completed GCI 2026, a data science program by the Matsuo-Iwasawa Lab, University of Tokyo
+- National Finalist, NEXUS 2026, with a model that maps flooded areas from aerial imagery
 
-- [Home Credit Default Risk](https://github.com/tiarafthzzhr/home-credit-default-risk): ML case study built for the Matsuo-Iwasawa Lab GCI, University of Tokyo
-- [AI Automation Risk](https://github.com/tiarafthzzhr/ai-automation-risk): predicting occupational automation risk, built for Data Science IGNITE 2026
-- [Rebound](https://github.com/tiarafthzzhr/Alibaba-Hackathon-2026): agentic AI travel assistant for flight disruptions
-- [SnapMap](https://github.com/tiarafthzzhr/FP-PEMMOB): geo-tagging photo travel journal for Android
+### Contact
 
-**Contact:** 5027241090@student.its.ac.id
+5027241090@student.its.ac.id
